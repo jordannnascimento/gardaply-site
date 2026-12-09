@@ -1,0 +1,165 @@
+{
+  "source": "https://www.gardaply.com/",
+  "checked_at": "2026-12-09",
+  "images": [
+    {
+      "product": "eucalyptus-plywood",
+      "file": "assets/images/eucalyptus-plywood.jpg",
+      "source_page": "https://www.gardaply.com/eucalyptus-plywood",
+      "source_image": "https://assets.zyrosite.com/mxBMqQjP7GurjGlD/compensado-de-eucalipto-2-A3Q2OezLLLc9xXeg.jpg",
+      "dimensions": [
+        1600,
+        899
+      ],
+      "sha256": "63662ef174908f3e54201e422a59d9aacd88b27e9409f8163aba15e506ac141d",
+      "note": "Fotografia fornecida pelo usuário para este produto.",
+      "source": "user_attachment",
+      "source_filename": "WhatsApp Image 2026-12-09 at 14.15.55 (1).jpeg"
+    },
+    {
+      "product": "pine-plywood",
+      "file": "assets/images/pine-plywood.jpg",
+      "source_page": "https://www.gardaply.com/pine-plywood",
+      "source_image": "https://assets.zyrosite.com/mxBMqQjP7GurjGlD/pine-plywood-dJoZ5vOPv1hJZNMD.jpg",
+      "dimensions": [
+        338,
+        450
+      ],
+      "sha256": "2166eeadf69afb4e7442bb9956ec37e314cb3fd91c3f5d1606b5610c4190fc42",
+      "note": "Fotografia fornecida pelo usuário para este produto.",
+      "source": "user_attachment",
+      "source_filename": "WhatsApp Image 2026-12-09 at 14.15.55 (3).jpeg"
+    },
+    {
+      "product": "pine-egp",
+      "file": "assets/images/pine-egp.jpg",
+      "source_page": "https://www.gardaply.com/pinus-boards",
+      "source_image": "https://assets.zyrosite.com/mxBMqQjP7GurjGlD/1588082977-389112-AGBn8eaKnlu5Nwye.jpg",
+      "dimensions": [
+        640,
+        480
+      ],
+      "sha256": "3389f284b35a66a7db2468c6a02ed6c39e89aaa68ee6e96ce536625ad64bdc85",
+      "note": "Fotografia de Pinus boards (EGP) no site atual."
+    },
+    {
+      "product": "pine-timber",
+      "file": "assets/images/sawn-timber.png",
+      "source_page": "https://www.gardaply.com/sawn-timber-eucalyptus-and-pine",
+      "source_image": "https://assets.zyrosite.com/mxBMqQjP7GurjGlD/4-AGBn8JpOyyuZ3apJ.png",
+      "dimensions": [
+        1080,
+        1080
+      ],
+      "sha256": "f966ecbee0d1ec6e8f62647075f31651c8f35ef5f1bcc4a5cbe8e7718d39fa4d",
+      "note": "Fotografia da categoria Sawn Timber, cuja ficha cita Pine/Eucalyptus/Teak. A foto não tem identificação individual de espécie."
+    },
+    {
+      "product": "eucalyptus-timber",
+      "file": "assets/images/eucalyptus-timber.webp",
+      "source": "user_attachment",
+      "source_filename": "image(1).webp",
+      "dimensions": [
+        739,
+        415
+      ],
+      "sha256": "a6e0a8b1db92f86cfe2d3b49551d04e4cb9cb8edc85325c6c4ad57986dd9cf83",
+      "note": "Fotografia de Eucalyptus Timber fornecida pelo usuário. Espelhada horizontalmente na apresentação do site por CSS.",
+      "display_transform": "horizontal mirror: CSS scaleX(-1)"
+    },
+    {
+      "product": "pallet-timber",
+      "file": "assets/images/pallet-timber.jpg",
+      "source_page": "https://www.gardaply.com/wood-for-pallets",
+      "source_image": "https://assets.zyrosite.com/mxBMqQjP7GurjGlD/wood-for-pallets-YBg7e2Ml0pHkwKgW.jpg",
+      "dimensions": [
+        750,
+        750
+      ],
+      "sha256": "c922f4415d7ff5d431d2fa649491fa10ba5dd60e58b76bb087062c74eb678038",
+      "note": "Fotografia fornecida pelo usuário para este produto.",
+      "source": "user_attachment",
+      "source_filename": "WhatsApp Image 2026-12-09 at 14.15.55.jpeg"
+    },
+    {
+      "product": "pine-handles",
+      "file": "assets/images/wooden-handles.webp",
+      "source_page": "https://www.gardaply.com/wooden-handles",
+      "source_image": "https://assets.zyrosite.com/mxBMqQjP7GurjGlD/image-mxBMLDEowPsRNoWj.webp",
+      "dimensions": [
+        1772,
+        1196
+      ],
+      "sha256": "181154558c8414571969948387b6378a3f2cafcb5696335a35693738e9df23f5",
+      "note": "Fotografia da categoria Wooden Handles; a ficha atual identifica Pine."
+    },
+    {
+      "product": "tauari-handles",
+      "file": "assets/images/tauari-handles.webp",
+      "source": "user_attachment",
+      "source_filename": "WhatsApp Image 2026-12-09 at 15.08.03.webp",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "sha256": "04ae7d18cb96e6b92a95f390327aff11339c239361062b14e3b61233e83f1bf0",
+      "note": "Fotografia de referência da madeira Tauari fornecida pelo usuário; não representa cabos acabados."
+    },
+    {
+      "product": "native-wood-decking",
+      "file": "assets/images/native-wood-decking.jpg",
+      "source_page": "https://www.gardaply.com/decking",
+      "source_image": "https://assets.zyrosite.com/mxBMqQjP7GurjGlD/deck-cumaru-extra-145-cm-foto-4-Y4LxzMRKe5H4ZRbN.jpg",
+      "dimensions": [
+        600,
+        600
+      ],
+      "sha256": "0f8737ce7b2909fe15b3760b0e6fe28ba12f6d87f2c6e96520355fa176e14cce",
+      "note": "Fotografia de decking; a ficha e o nome do arquivo indicam cumaru."
+    },
+    {
+      "section": "hero",
+      "file": "assets/images/hero-wood.png",
+      "source_page": "https://www.gardaply.com/",
+      "source_image": "https://assets.zyrosite.com/mxBMqQjP7GurjGlD/rumobras-29-Yg2qnegvwQhqQxe3.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "de90c355489b9dde588ca994e10c593fef6cca7399b6538f02d3ac387553f3bc"
+    },
+    {
+      "section": "story",
+      "file": "assets/images/forest-material.jpg",
+      "source_page": "https://www.gardaply.com/",
+      "source_image": "https://assets.zyrosite.com/mxBMqQjP7GurjGlD/dscf9440-AE0aDeaLGDiRlobR.jpg",
+      "dimensions": [
+        3240,
+        2160
+      ],
+      "sha256": "99ff412b1ae278d490feea4ea78f98173aea31b1c46a52bb73f8fff9d58f6ded"
+    },
+    {
+      "section": "contact",
+      "file": "assets/images/garda-wood-production.png",
+      "source_page": "https://www.gardaply.com/",
+      "source_image": "https://assets.zyrosite.com/mxBMqQjP7GurjGlD/rumobras-18-AVL1EkW478SDjxxM.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "07df473fb581f1447d2393061190aa8e880899382fa261e369025c9e58ea3346"
+    },
+    {
+      "section": "geography",
+      "file": "assets/images/south-america-map.png",
+      "source_page": "https://www.gardaply.com/",
+      "source_image": "https://assets.zyrosite.com/mxBMqQjP7GurjGlD/south-america-map-mP4O2qRDOKSyvPlD.png",
+      "dimensions": [
+        2084,
+        2084
+      ],
+      "sha256": "e13777e699006869dcfe37e74f60b834cff0b79453e62fc1410fd64d9e511e1a"
+    }
+  ]
+}

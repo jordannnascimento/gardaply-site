@@ -1,0 +1,294 @@
+[
+  {
+    "slug": "pine-plywood",
+    "name": "Pine Plywood",
+    "category": "boards",
+    "eyebrow": "Plywood / Boards",
+    "description": "Pine plywood sourced through GardaPly’s South American supplier network. Specific grades, dimensions and compliance documentation are confirmed for each inquiry.",
+    "short": "Pine plywood for construction and commercial applications.",
+    "tags": [
+      "Pine",
+      "Plywood",
+      "Plywood panels"
+    ],
+    "headline": "Engineered for the work ahead.",
+    "specs": [
+      [
+        "Species",
+        "Pine"
+      ],
+      [
+        "Listed compliance programs",
+        "TSCA/CARB · EUDR · CE4 · CE2+"
+      ],
+      [
+        "Grades, sheet sizes and thickness",
+        "Contact our team for current options"
+      ]
+    ]
+  },
+  {
+    "slug": "eucalyptus-plywood",
+    "name": "Eucalyptus Plywood",
+    "category": "boards",
+    "eyebrow": "Plywood / Boards",
+    "description": "Eucalyptus plywood for commercial and industrial applications. Contact our team to confirm grades, dimensions and documentation for your order.",
+    "short": "Eucalyptus plywood with technical grades and dimensions.",
+    "tags": [
+      "Eucalyptus",
+      "Plywood",
+      "Plywood panels"
+    ],
+    "headline": "Performance built into every layer.",
+    "specs": [
+      [
+        "Quality grades",
+        "BB/BB (above 12 mm); BB/CC (above 6 mm); CC/CC (all thicknesses)"
+      ],
+      [
+        "Featured product",
+        "Grade BB/CC · 18 mm thickness"
+      ],
+      [
+        "Featured sheet sizes",
+        "2440 × 1220; 2500 × 1250; 3050 × 1220; 3050 × 1250; 3050 × 1500; 2200 × 1600; 2200 × 1700 mm"
+      ],
+      [
+        "Featured density",
+        "620–700 kg/m³"
+      ],
+      [
+        "Featured container volume",
+        "39–42 m³"
+      ],
+      [
+        "Additional listed sourcing options",
+        "Pine and Eucalyptus · Thicknesses 6, 9, 12, 15, 18 and 21 mm · Sizes 1220 × 2440, 1250 × 2500 and 3050 × 1525 mm · Class 2 / Class 3"
+      ],
+      [
+        "Standards for selected products",
+        "TSCA/CARB · CE2"
+      ]
+    ]
+  },
+  {
+    "slug": "pine-egp",
+    "name": "Pine EGP",
+    "category": "boards",
+    "eyebrow": "Plywood / Boards",
+    "description": "Pine edge-glued panels (EGP) for projects requiring a solid wood panel format. Confirm dimensions, grade and finish with our team.",
+    "short": "Pine edge-glued panels with natural character.",
+    "tags": [
+      "Pine",
+      "Edge-glued",
+      "Panels"
+    ],
+    "headline": "Natural character, consistent panels.",
+    "specs": [
+      [
+        "Product",
+        "Pinus Boards · Edge Glued Panels (EGP)"
+      ],
+      [
+        "Listed compliance programs",
+        "EUDR Compliant"
+      ],
+      [
+        "Thickness and dimensions",
+        "Request an updated technical specification"
+      ]
+    ]
+  },
+  {
+    "slug": "pallet-timber",
+    "name": "Pallet Timber",
+    "category": "timber",
+    "eyebrow": "Timber",
+    "description": "Timber supply programs for pallet and packaging applications. Specify required species, cut, dimensions, volume and destination.",
+    "short": "Pine and eucalyptus material for pallet production.",
+    "tags": [
+      "Pine",
+      "Eucalyptus",
+      "Industrial"
+    ],
+    "headline": "Industrial wood for reliable supply.",
+    "specs": [
+      [
+        "Species",
+        "Pine / Eucalyptus"
+      ],
+      [
+        "Product category",
+        "Wood for Pallets"
+      ],
+      [
+        "Dimensions and volume",
+        "Specify requirements when requesting a quote"
+      ]
+    ]
+  },
+  {
+    "slug": "pine-timber",
+    "name": "Pine Timber",
+    "category": "timber",
+    "eyebrow": "Timber",
+    "description": "Pine sawn timber sourced for commercial and industrial applications. Sections, lengths, grades and kiln-drying requirements are confirmed on request.",
+    "short": "Pine sawn timber for industry and manufacturing.",
+    "tags": [
+      "Pine",
+      "Sawn timber",
+      "Commercial supply"
+    ],
+    "headline": "Precision begins with the right timber.",
+    "specs": [
+      [
+        "Species",
+        "Pine"
+      ],
+      [
+        "Product",
+        "Sawn timber"
+      ],
+      [
+        "Dimensions and grades",
+        "Confirm required specifications with GardaPly"
+      ],
+      [
+        "Availability and certification",
+        "Supplier- and order-specific; request current documentation"
+      ]
+    ]
+  },
+  {
+    "slug": "eucalyptus-timber",
+    "name": "Eucalyptus Timber",
+    "category": "timber",
+    "eyebrow": "Timber",
+    "description": "Eucalyptus sawn timber supplied through GardaPly’s sourcing network. Confirm grade, dimensions, volume and destination when requesting a quote.",
+    "short": "Eucalyptus sawn timber for commercial sourcing.",
+    "tags": [
+      "Eucalyptus",
+      "Sawn timber",
+      "Commercial supply"
+    ],
+    "headline": "Strength from the right source.",
+    "specs": [
+      [
+        "Species",
+        "Eucalyptus"
+      ],
+      [
+        "Product",
+        "Sawn timber"
+      ],
+      [
+        "Dimensions and grades",
+        "Confirm required specifications with GardaPly"
+      ],
+      [
+        "Availability and certification",
+        "Supplier- and order-specific; request current documentation"
+      ]
+    ]
+  },
+  {
+    "slug": "pine-handles",
+    "name": "Pine Handles",
+    "category": "handles",
+    "eyebrow": "Handles",
+    "description": "Pine wooden handles for industrial and commercial sourcing. Share profile, dimensions and finish specifications to receive current options.",
+    "short": "Pine wooden handles and components.",
+    "tags": [
+      "Pine",
+      "Wooden handles",
+      "Components"
+    ],
+    "headline": "Small components. Dependable quality.",
+    "specs": [
+      [
+        "Species",
+        "Pine"
+      ],
+      [
+        "Product",
+        "Wooden handles"
+      ],
+      [
+        "Profiles, dimensions and finishing",
+        "Confirm on inquiry"
+      ],
+      [
+        "Compliance",
+        "Certification status depends on the supplier and shipment"
+      ]
+    ]
+  },
+  {
+    "slug": "tauari-handles",
+    "name": "Tauari Handles",
+    "category": "handles",
+    "eyebrow": "Handles",
+    "description": "Tauari wooden handles sourced to your specifications. Contact our team to discuss dimensions, profiles, finish and current availability.",
+    "short": "Tauari wooden handles, sourced to specification.",
+    "tags": [
+      "Tauari",
+      "Wooden handles",
+      "Components"
+    ],
+    "headline": "Considered details, reliable sourcing.",
+    "specs": [
+      [
+        "Species",
+        "Tauari"
+      ],
+      [
+        "Product",
+        "Wooden handles"
+      ],
+      [
+        "Profiles, dimensions and finishing",
+        "Confirm dimensions, profiles and finish with our team"
+      ],
+      [
+        "Availability and certification",
+        "Contact GardaPly for current supplier documentation"
+      ]
+    ]
+  },
+  {
+    "slug": "native-wood-decking",
+    "name": "Native Wood Decking",
+    "category": "decking",
+    "eyebrow": "Decking",
+    "description": "Native hardwood decking for exterior applications. Contact our team to confirm species, dimensions, availability and documentation.",
+    "short": "Natural hardwood decking for outdoor environments.",
+    "tags": [
+      "Native hardwood",
+      "Exterior",
+      "Decking"
+    ],
+    "headline": "Outside, made exceptional.",
+    "specs": [
+      [
+        "Product group",
+        "Native wood decking"
+      ],
+      [
+        "Species previously listed",
+        "Cumaru · Garapa · Guariuba · Jatobá · Cabreuva · Others (subject to confirmation)"
+      ],
+      [
+        "Example board dimensions previously listed",
+        "Thickness: 21 mm · Widths: 90 / 120 / 145 mm · Length: 4–7 ft"
+      ],
+      [
+        "Example decking tile previously listed",
+        "300 × 300 × 27 mm"
+      ],
+      [
+        "Certification",
+        "Request supplier- and shipment-specific documentation"
+      ]
+    ]
+  }
+]

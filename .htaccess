@@ -1,0 +1,32 @@
+# GardaPly — shared hosting (Apache / LiteSpeed, Hostinger)
+Options -Indexes
+DirectoryIndex index.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Retired legacy product page. The Specials page is intentionally not recreated.
+RewriteRule ^eucalyptus-plywood-old/?$ /eucalyptus-plywood/ [R=301,L]
+# Legacy URLs mapped to the new nine-product catalog.
+RewriteRule ^pinus-boards-egp/?$ /pine-egp/ [R=301,L]
+RewriteRule ^wood-for-pallets/?$ /pallet-timber/ [R=301,L]
+RewriteRule ^sawn-timber/?$ /wood-products-catalog/?category=timber [R=301,L,NE]
+RewriteRule ^wooden-handles/?$ /wood-products-catalog/?category=handles [R=301,L,NE]
+RewriteRule ^decking/?$ /native-wood-decking/ [R=301,L]
+RewriteRule ^(veneers|logs-eucalyptus|logs-teak|doors|moulding)/?$ /wood-products-catalog/ [R=301,L]
+# Serve existing directories as canonical URLs with a trailing slash.
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_URI} !/$
+RewriteRule ^(.+)$ /$1/ [R=301,L]
+</IfModule>
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 1 year"
+ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/svg+xml "access plus 1 year"
+ExpiresByType text/css "access plus 14 days"
+ExpiresByType application/javascript "access plus 14 days"
+</IfModule>

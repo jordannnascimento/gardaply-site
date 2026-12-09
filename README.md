@@ -29,9 +29,9 @@ Visual institucional tradicional, com detalhes modernos discretos. Cabeçalho br
 
 ## Abrir no computador
 
-Os links usam caminhos a partir da raiz do site (`/assets/`, `/pine-plywood/` etc.). Para navegar pelas 13 páginas, abra a pasta `gardaply-html-static` com um servidor local, como a extensão Live Server do VS Code. Abrir o arquivo `index.html` isoladamente com `file://` não reproduz corretamente esses caminhos.
+Os links usam caminhos a partir da raiz do site (`/assets/`, `/pine-plywood/` etc.). Para navegar pelas 13 páginas, abra a pasta raiz do projeto (a que contém `index.html`) com um servidor local, como a extensão Live Server do VS Code. Abrir o arquivo `index.html` isoladamente com `file://` não reproduz corretamente esses caminhos.
 
-Se Python estiver instalado, abra o Terminal dentro de `gardaply-html-static` e execute:
+Se Python estiver instalado, abra o Terminal na pasta raiz do projeto e execute:
 
 ```bash
 python3 -m http.server 8000
@@ -41,7 +41,7 @@ Abra `http://localhost:8000` no navegador. Para encerrar, pressione Control + C 
 
 ## Enviar à Hostinger
 
-Em uma hospedagem que aceite arquivos HTML, envie **o conteúdo de `gardaply-html-static/`** para a raiz `public_html`, incluindo as pastas de produtos e `assets/`. O arquivo inicial deve ficar em `public_html/index.html`.
+Em uma hospedagem que aceite arquivos HTML, envie **o conteúdo da pasta raiz do projeto** para a raiz `public_html`, incluindo as pastas de produtos e `assets/`. O arquivo inicial deve ficar em `public_html/index.html`.
 
 O pacote é destinado à hospedagem de arquivos. A publicação no domínio é uma etapa separada.
 

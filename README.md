@@ -29,9 +29,7 @@ Visual institucional tradicional, com detalhes modernos discretos. Cabeçalho br
 
 ## Abrir no computador
 
-Os links usam caminhos a partir da raiz do site (`/assets/`, `/pine-plywood/` etc.). Para navegar pelas 13 páginas, abra a pasta raiz do projeto (a que contém `index.html`) com um servidor local, como a extensão Live Server do VS Code. Abrir o arquivo `index.html` isoladamente com `file://` não reproduz corretamente esses caminhos.
-
-Se Python estiver instalado, abra o Terminal na pasta raiz do projeto e execute:
+Os links e arquivos usam caminhos relativos à página atual. Assim, a mesma estrutura funciona tanto na raiz de um domínio quanto em uma pasta de projeto, como `https://jordannnascimento.github.io/gardaply-site/`. Para navegar pelas 13 páginas no computador, abra a pasta raiz do projeto (a que contém `index.html`) com um servidor local, como a extensão Live Server do VS Code. Um servidor local reproduz corretamente a navegação por diretórios. Se Python estiver instalado, abra o Terminal na pasta raiz do projeto e execute:
 
 ```bash
 python3 -m http.server 8000
